@@ -78,3 +78,27 @@ body {
     grid-area: 3 / 3 / 4 / 4;
     background: #a55eea;
 }
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 20px 0;
+}
+.flex-item{
+    flex: 1;
+    min-width: 150px;
+}
+.flex-directions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 20px 0;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 10px;
+}
+.flex-column{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
