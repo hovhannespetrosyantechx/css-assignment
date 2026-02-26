@@ -256,3 +256,17 @@ tr {
     accent-color: #667eea;
     cursor: pointer;
 }
+.position-fixed {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #dc3545;
+    z-index: 1000;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
