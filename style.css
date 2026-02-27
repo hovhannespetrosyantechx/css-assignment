@@ -25,6 +25,7 @@
     --styled-input-border-color: #e2e8f0;
     --styled-radio-accent-color: #667eea;
     --possition-fixed-background-color: #dc3545;
+    --styled-input-hover-color: #cdd5e0;
 }
 *{
     margin: 0;
@@ -75,6 +76,10 @@ div{
     border-radius: 10px;
     text-align: center;
     font-weight: bold;
+    transition: all 0.3s ease;
+}
+.demo-item:hover{
+    transform: translateY(-5px);
 }
 .grid-advanced{
     display: grid;
@@ -221,6 +226,9 @@ tr {
     transition: all 0.3s ease;
     background: var(--secondary-color);
 }
+.styled-input:hover{
+    border-color: var(--styled-input-hover-color)
+}
 .input-success {
     border-color: var(--success-color) !important;
     box-shadow: 0 0 0 3px rgba(56, 161, 105, 0.1) !important;
@@ -239,6 +247,12 @@ tr {
     cursor: pointer;
     transition: all 0.3s ease;
 }
+.styled-select:focus {
+    outline: none;
+    border-color: var(--styled-radio-accent-color);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
 .radio-group {
     display: flex;
     gap: 20px;
@@ -267,7 +281,7 @@ tr {
     font-family: inherit;
     resize: vertical;
     min-height: 120px;
-    transition: all 0.3s ease;
+
 }
 .checkbox-group {
     display: flex;
@@ -295,6 +309,4 @@ tr {
     justify-content: center;
     font-size: 12px;
 }
-.demo-item:hover{
-    transform: translateY(-5px);
-}
+
